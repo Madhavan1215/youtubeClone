@@ -1,0 +1,101 @@
+.sidebar
+{
+    width:80px;
+    display: flex;
+    flex-direction: column;
+    position:fixed;
+    top:70px;
+    bottom:0;
+    left:0;
+    width:80px;
+    align-items: center;
+}
+.home
+{
+    height:60px;
+    padding-left: 3px;
+
+}
+.explore
+{
+    height:60px;
+    padding-left: 4px;
+}
+.subsciption
+{
+    height:60px;
+    padding-left: 8px;
+}
+.music
+{
+    height:60px;
+}
+.library
+{
+    height:60px;
+}
+.home-icon
+{
+    height:35px;
+    margin-left: 15px;
+}
+.exp-icon
+{
+    height:35px;
+    margin-left: 15px;
+}
+.sub-icon
+{
+    height:35px;
+    margin-left: 25px;
+}
+.mus-icon
+{
+    height:35px;
+    margin-left: 15px;
+}
+.lib-icon
+{
+    height:35px;
+    margin-left: 15px;
+}
+.home-text
+{
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    color: rgb(66, 62, 62);
+    margin-left:18px;
+}
+.exp-text
+{
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    color: rgb(66, 62, 62);
+    margin-left:14px;
+    
+
+}
+.sub-text
+{
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    color: rgb(66, 62, 62);
+    margin-left:10px;
+
+}
+.mus-text
+{ 
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    color: rgb(66, 62, 62);
+    margin-left:18px;
+
+}
+.lib-text
+{
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    color: rgb(66, 62, 62);
+    margin-left:15px;
+
+}
